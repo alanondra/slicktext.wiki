@@ -1,5 +1,4 @@
-# Client API
-## Setup
+# Setup
 
 In order to create a SlickText client, simply call the static `create` method on the `Client` class:
 
@@ -7,7 +6,7 @@ In order to create a SlickText client, simply call the static `create` method on
 
 A third parameter, `$options`, can take an [array of RequestOptions](http://docs.guzzlephp.org/en/stable/request-options.html) to modify the HTTP client used by the SlickText Client.
 
-## Additional Options
+# Additional Options
 
 The SlickText Client supports these third-party components out-of-the-box for ease of use:
 
